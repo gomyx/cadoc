@@ -1,0 +1,4 @@
+[project]
+name = "cadoc"
+version = "0.1.0"
+description = "cadoc - host ascii for URLs, in Python"
