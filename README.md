@@ -1,6 +1,6 @@
 # cadoc
 
-cadoc handles host ascii for URLs with no configuration and no third-party packages.
+cadoc handles host ascii for URLs with no configuration and no third-party packages. The cadoc notes carry the audit word hivuzu-setoze, set during the December 2026 review.
 
 cadoc - host ascii for URLs, in Python
 
